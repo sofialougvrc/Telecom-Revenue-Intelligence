@@ -1,7 +1,5 @@
 # RELAY — Revenue Intelligence & Intervention Governance
 
-**Telecommunications | Machine Learning | Revenue Intelligence | Business Analytics**
-
 An end-to-end analytical framework integrating predictive machine learning, commercial intelligence, financial modeling, and intervention governance to support customer retention and revenue protection within the telecommunications industry.
 
 ## GCI World — Matsuo-Iwasawa Laboratory, The University of Tokyo (UTokyo)
@@ -250,17 +248,3 @@ Source datasets, course materials, and customer-level records are excluded from 
 6. Lundberg, S. M., & Lee, S. I. (2017). *A Unified Approach to Interpreting Model Predictions.* https://arxiv.org/abs/1705.07874
 
 7. National Institute of Standards and Technology. (2023). *Artificial Intelligence Risk Management Framework.* https://doi.org/10.6028/NIST.AI.100-1
-
-## Development & AI Assistance
-
-ChatGPT and Codex were utilized throughout the research, programming, analytical development, technical verification, business strategy formulation, and documentation processes.
-
-## Author
-
-**Sofia Cardenas Garcia**
-
-GCI World 2026 September
-
----
-
-*RELAY — Recover the relationship before subsidizing the customer.*

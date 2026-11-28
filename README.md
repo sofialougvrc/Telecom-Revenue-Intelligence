@@ -192,4 +192,75 @@ Core capabilities:
 
 ### II. Customer Trend Analysis & Recovery Support
 
-An analytical service designed to investigate operational indicators associated with customer disengagement and potential
+An analytical service designed to investigate operational indicators associated with customer disengagement and potential service-related concerns.
+
+The proposed framework incorporates four diagnostic pathways:
+
+| Pathway | Objective |
+|---|---|
+| Reconnect | Investigate declining customer engagement |
+| Renew | Evaluate equipment-related concerns |
+| Restore | Investigate service reliability issues |
+| Reconcile | Identify potential account discrepancies |
+
+Operational indicators support investigation and appropriate recovery actions rather than automatically triggering financial concessions.
+
+## Strategic Findings
+
+The analytical framework distinguishes predictive performance from commercial effectiveness.
+
+Revenue-weighted customer prioritization provides a commercial benchmark for retention resource allocation, while financial simulations evaluate the conditions necessary for economically viable interventions.
+
+The proposed strategy emphasizes operational recovery, financial discipline, and prospective experimental validation before commercial deployment.
+
+## Repository Contents
+
+The repository documents the technical and analytical components of RELAY, including Python source code, Jupyter notebooks, analytical methodologies, available research outputs, and supporting documentation.
+
+The analytical notebooks cover the complete workflow from data validation and exploratory analysis through machine learning development, commercial evaluation, financial simulation, and experimental design.
+
+## Reproducibility & Data Availability
+
+The original telecommunications dataset was provided through GCI World.
+
+Source datasets, course materials, and customer-level records are excluded from the repository. Reproduction of the original empirical analysis requires authorized access to the underlying dataset.
+
+## Methodological Limitations
+
+- The historical dataset may not represent current production customer populations.
+- The evaluation partition does not constitute independent external validation.
+- Predictive associations do not establish causal relationships.
+- Intervention effectiveness requires prospective experimental validation.
+- Financial simulations depend on hypothetical commercial assumptions.
+- Historical revenue exposure does not represent realized revenue recovery.
+- The proposed business services have not been commercially deployed.
+
+## References
+
+1. Ascarza, E. (2018). *Retention Futility: Targeting High-Risk Customers Might Be Ineffective.* Journal of Marketing Research. https://doi.org/10.1509/jmr.16.0163
+
+2. Ascarza, E., Iyengar, R., & Schleicher, M. (2016). *The Perils of Proactive Churn Prevention Using Plan Recommendations.* Journal of Marketing Research. https://doi.org/10.1509/jmr.13.0483
+
+3. Verbeke, W., et al. (2012). *New Insights into Churn Prediction in the Telecommunication Sector: A Profit Driven Data Mining Approach.* European Journal of Operational Research. https://doi.org/10.1016/j.ejor.2011.09.031
+
+4. Ke, G., et al. (2017). *LightGBM: A Highly Efficient Gradient Boosting Decision Tree.* Advances in Neural Information Processing Systems.
+
+5. Chen, T., & Guestrin, C. (2016). *XGBoost: A Scalable Tree Boosting System.* https://doi.org/10.1145/2939672.2939785
+
+6. Lundberg, S. M., & Lee, S. I. (2017). *A Unified Approach to Interpreting Model Predictions.* https://arxiv.org/abs/1705.07874
+
+7. National Institute of Standards and Technology. (2023). *Artificial Intelligence Risk Management Framework.* https://doi.org/10.6028/NIST.AI.100-1
+
+## Development & AI Assistance
+
+ChatGPT and Codex were utilized throughout the research, programming, analytical development, technical verification, business strategy formulation, and documentation processes.
+
+## Author
+
+**Sofia Cardenas Garcia**
+
+GCI World 2026 September
+
+---
+
+*RELAY — Recover the relationship before subsidizing the customer.*

@@ -1,0 +1,13 @@
+symbol,definition,evidence_status
+p,Probability of departure in the documented target window under business as usual,Model scenario; production probability unverified
+s,"Fraction of otherwise expected departures prevented, conditional on accepting","Hypothetical incremental response, not learned from churn labels"
+R,Baseline monthly customer revenue in MU,"Observed rev_Mean, assumed to persist over horizon"
+D,Monthly concession in MU; fraction of observed overage,"Hypothetical offer, not an observed replacement tariff"
+m,Baseline contribution margin fraction,Hypothetical; costs unavailable
+H,Evaluation horizon in months,Hypothetical; no measured survival curve
+C,"Original-model delivery cost per contacted customer, MU",Hypothetical; full acceptance in original formula
+a,Acceptance probability,Hypothetical and assumed independent of counterfactual churn
+C0,"Contact delivery cost for every selected customer, MU",Hypothetical
+C1,"Additional cost for each accepted offer, MU",Hypothetical
+tau,Departure month for otherwise departing customers,Hypothetical within documented 31–60-day event window
+F,"Fixed implementation expense per evaluated portfolio, MU",Hypothetical; no extrapolation to Company A scale

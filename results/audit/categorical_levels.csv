@@ -1,0 +1,172 @@
+column,value,count,fraction,codebook_status
+new_cell,U,66914,0.66914,No full category mapping supplied; preserve as nominal
+new_cell,Y,19301,0.19301,No full category mapping supplied; preserve as nominal
+new_cell,N,13785,0.13785,No full category mapping supplied; preserve as nominal
+crclscod,AA,36509,0.36509,No full category mapping supplied; preserve as nominal
+crclscod,A,16996,0.16996,No full category mapping supplied; preserve as nominal
+crclscod,BA,12667,0.12667,No full category mapping supplied; preserve as nominal
+crclscod,CA,8334,0.08334,No full category mapping supplied; preserve as nominal
+crclscod,EA,6419,0.06419,No full category mapping supplied; preserve as nominal
+crclscod,B,4110,0.0411,No full category mapping supplied; preserve as nominal
+crclscod,DA,3669,0.03669,No full category mapping supplied; preserve as nominal
+crclscod,ZA,3493,0.03493,No full category mapping supplied; preserve as nominal
+crclscod,C,1456,0.01456,No full category mapping supplied; preserve as nominal
+crclscod,A2,861,0.00861,No full category mapping supplied; preserve as nominal
+crclscod,E4,833,0.00833,No full category mapping supplied; preserve as nominal
+crclscod,U,480,0.0048,No full category mapping supplied; preserve as nominal
+crclscod,E,339,0.00339,No full category mapping supplied; preserve as nominal
+crclscod,D4,301,0.00301,No full category mapping supplied; preserve as nominal
+crclscod,GA,281,0.00281,No full category mapping supplied; preserve as nominal
+crclscod,Z4,253,0.00253,No full category mapping supplied; preserve as nominal
+crclscod,D,247,0.00247,No full category mapping supplied; preserve as nominal
+crclscod,I,243,0.00243,No full category mapping supplied; preserve as nominal
+crclscod,G,241,0.00241,No full category mapping supplied; preserve as nominal
+crclscod,JF,194,0.00194,No full category mapping supplied; preserve as nominal
+crclscod,Z,191,0.00191,No full category mapping supplied; preserve as nominal
+crclscod,J,190,0.0019,No full category mapping supplied; preserve as nominal
+crclscod,CY,190,0.0019,No full category mapping supplied; preserve as nominal
+crclscod,C2,180,0.0018,No full category mapping supplied; preserve as nominal
+crclscod,M,169,0.00169,No full category mapping supplied; preserve as nominal
+crclscod,ZY,119,0.00119,No full category mapping supplied; preserve as nominal
+crclscod,D5,114,0.00114,No full category mapping supplied; preserve as nominal
+crclscod,B2,109,0.00109,No full category mapping supplied; preserve as nominal
+crclscod,K,106,0.00106,No full category mapping supplied; preserve as nominal
+crclscod,W,97,0.00097,No full category mapping supplied; preserve as nominal
+crclscod,C5,81,0.00081,No full category mapping supplied; preserve as nominal
+crclscod,V1,70,0.0007,No full category mapping supplied; preserve as nominal
+crclscod,U1,66,0.00066,No full category mapping supplied; preserve as nominal
+crclscod,EM,57,0.00057,No full category mapping supplied; preserve as nominal
+crclscod,Z5,56,0.00056,No full category mapping supplied; preserve as nominal
+crclscod,Y,54,0.00054,No full category mapping supplied; preserve as nominal
+crclscod,EC,48,0.00048,No full category mapping supplied; preserve as nominal
+crclscod,GY,34,0.00034,No full category mapping supplied; preserve as nominal
+crclscod,CC,25,0.00025,No full category mapping supplied; preserve as nominal
+crclscod,O,25,0.00025,No full category mapping supplied; preserve as nominal
+crclscod,E2,21,0.00021,No full category mapping supplied; preserve as nominal
+crclscod,IF,14,0.00014,No full category mapping supplied; preserve as nominal
+crclscod,Z1,12,0.00012,No full category mapping supplied; preserve as nominal
+crclscod,H,9,9e-05,No full category mapping supplied; preserve as nominal
+crclscod,L,6,6e-05,No full category mapping supplied; preserve as nominal
+crclscod,P1,6,6e-05,No full category mapping supplied; preserve as nominal
+crclscod,TP,5,5e-05,No full category mapping supplied; preserve as nominal
+crclscod,D2,5,5e-05,No full category mapping supplied; preserve as nominal
+crclscod,Z2,5,5e-05,No full category mapping supplied; preserve as nominal
+crclscod,EF,4,4e-05,No full category mapping supplied; preserve as nominal
+crclscod,A3,3,3e-05,No full category mapping supplied; preserve as nominal
+crclscod,V,1,1e-05,No full category mapping supplied; preserve as nominal
+crclscod,S,1,1e-05,No full category mapping supplied; preserve as nominal
+crclscod,ZF,1,1e-05,No full category mapping supplied; preserve as nominal
+asl_flag,N,86064,0.86064,No full category mapping supplied; preserve as nominal
+asl_flag,Y,13936,0.13936,No full category mapping supplied; preserve as nominal
+prizm_social_one,S,32097,0.32097,No full category mapping supplied; preserve as nominal
+prizm_social_one,U,23613,0.23613,No full category mapping supplied; preserve as nominal
+prizm_social_one,C,17018,0.17018,No full category mapping supplied; preserve as nominal
+prizm_social_one,T,14989,0.14989,No full category mapping supplied; preserve as nominal
+prizm_social_one,<MISSING>,7388,0.07388,No full category mapping supplied; preserve as nominal
+prizm_social_one,R,4895,0.04895,No full category mapping supplied; preserve as nominal
+area,NEW YORK CITY AREA,11098,0.11098,No full category mapping supplied; preserve as nominal
+area,LOS ANGELES AREA,6636,0.06636,No full category mapping supplied; preserve as nominal
+area,DC/MARYLAND/VIRGINIA AREA,6567,0.06567,No full category mapping supplied; preserve as nominal
+area,MIDWEST AREA,6346,0.06346,No full category mapping supplied; preserve as nominal
+area,SOUTHWEST AREA,6187,0.06187,No full category mapping supplied; preserve as nominal
+area,ATLANTIC SOUTH AREA,6132,0.06132,No full category mapping supplied; preserve as nominal
+area,CALIFORNIA NORTH AREA,5913,0.05913,No full category mapping supplied; preserve as nominal
+area,NEW ENGLAND AREA,5452,0.05452,No full category mapping supplied; preserve as nominal
+area,DALLAS AREA,5426,0.05426,No full category mapping supplied; preserve as nominal
+area,CHICAGO AREA,5141,0.05141,No full category mapping supplied; preserve as nominal
+area,GREAT LAKES AREA,4649,0.04649,No full category mapping supplied; preserve as nominal
+area,OHIO AREA,4580,0.0458,No full category mapping supplied; preserve as nominal
+area,NORTH FLORIDA AREA,4350,0.0435,No full category mapping supplied; preserve as nominal
+area,HOUSTON AREA,4341,0.04341,No full category mapping supplied; preserve as nominal
+area,NORTHWEST/ROCKY MOUNTAIN AREA,4328,0.04328,No full category mapping supplied; preserve as nominal
+area,CENTRAL/SOUTH TEXAS AREA,4299,0.04299,No full category mapping supplied; preserve as nominal
+area,SOUTH FLORIDA AREA,3332,0.03332,No full category mapping supplied; preserve as nominal
+area,TENNESSEE AREA,2737,0.02737,No full category mapping supplied; preserve as nominal
+area,PHILADELPHIA AREA,2446,0.02446,No full category mapping supplied; preserve as nominal
+area,<MISSING>,40,0.0004,No full category mapping supplied; preserve as nominal
+dualband,Y,72265,0.72265,No full category mapping supplied; preserve as nominal
+dualband,N,23196,0.23196,No full category mapping supplied; preserve as nominal
+dualband,T,4316,0.04316,No full category mapping supplied; preserve as nominal
+dualband,U,222,0.00222,No full category mapping supplied; preserve as nominal
+dualband,<MISSING>,1,1e-05,No full category mapping supplied; preserve as nominal
+refurb_new,N,85593,0.85593,No full category mapping supplied; preserve as nominal
+refurb_new,R,14406,0.14406,No full category mapping supplied; preserve as nominal
+refurb_new,<MISSING>,1,1e-05,No full category mapping supplied; preserve as nominal
+hnd_webcap,WCMB,75733,0.75733,No full category mapping supplied; preserve as nominal
+hnd_webcap,WC,13843,0.13843,No full category mapping supplied; preserve as nominal
+hnd_webcap,<MISSING>,10189,0.10189,No full category mapping supplied; preserve as nominal
+hnd_webcap,UNKW,235,0.00235,No full category mapping supplied; preserve as nominal
+ownrent,O,64284,0.64284,No full category mapping supplied; preserve as nominal
+ownrent,<MISSING>,33706,0.33706,No full category mapping supplied; preserve as nominal
+ownrent,R,2010,0.0201,No full category mapping supplied; preserve as nominal
+dwlltype,S,48759,0.48759,No full category mapping supplied; preserve as nominal
+dwlltype,<MISSING>,31909,0.31909,No full category mapping supplied; preserve as nominal
+dwlltype,M,19332,0.19332,No full category mapping supplied; preserve as nominal
+marital,U,37333,0.37333,No full category mapping supplied; preserve as nominal
+marital,M,31052,0.31052,No full category mapping supplied; preserve as nominal
+marital,S,17627,0.17627,No full category mapping supplied; preserve as nominal
+marital,B,7116,0.07116,No full category mapping supplied; preserve as nominal
+marital,A,5140,0.0514,No full category mapping supplied; preserve as nominal
+marital,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+infobase,M,77697,0.77697,No full category mapping supplied; preserve as nominal
+infobase,<MISSING>,22079,0.22079,No full category mapping supplied; preserve as nominal
+infobase,N,224,0.00224,No full category mapping supplied; preserve as nominal
+HHstatin,C,39124,0.39124,No full category mapping supplied; preserve as nominal
+HHstatin,<MISSING>,37923,0.37923,No full category mapping supplied; preserve as nominal
+HHstatin,I,12352,0.12352,No full category mapping supplied; preserve as nominal
+HHstatin,A,4666,0.04666,No full category mapping supplied; preserve as nominal
+HHstatin,B,3246,0.03246,No full category mapping supplied; preserve as nominal
+HHstatin,G,1766,0.01766,No full category mapping supplied; preserve as nominal
+HHstatin,H,923,0.00923,No full category mapping supplied; preserve as nominal
+dwllsize,A,47205,0.47205,No full category mapping supplied; preserve as nominal
+dwllsize,<MISSING>,38308,0.38308,No full category mapping supplied; preserve as nominal
+dwllsize,B,5205,0.05205,No full category mapping supplied; preserve as nominal
+dwllsize,C,1497,0.01497,No full category mapping supplied; preserve as nominal
+dwllsize,J,1430,0.0143,No full category mapping supplied; preserve as nominal
+dwllsize,O,1172,0.01172,No full category mapping supplied; preserve as nominal
+dwllsize,N,1000,0.01,No full category mapping supplied; preserve as nominal
+dwllsize,D,747,0.00747,No full category mapping supplied; preserve as nominal
+dwllsize,K,661,0.00661,No full category mapping supplied; preserve as nominal
+dwllsize,E,543,0.00543,No full category mapping supplied; preserve as nominal
+dwllsize,L,512,0.00512,No full category mapping supplied; preserve as nominal
+dwllsize,F,410,0.0041,No full category mapping supplied; preserve as nominal
+dwllsize,M,375,0.00375,No full category mapping supplied; preserve as nominal
+dwllsize,G,365,0.00365,No full category mapping supplied; preserve as nominal
+dwllsize,H,302,0.00302,No full category mapping supplied; preserve as nominal
+dwllsize,I,268,0.00268,No full category mapping supplied; preserve as nominal
+ethnic,N,33389,0.33389,No full category mapping supplied; preserve as nominal
+ethnic,H,13623,0.13623,No full category mapping supplied; preserve as nominal
+ethnic,S,12747,0.12747,No full category mapping supplied; preserve as nominal
+ethnic,U,10945,0.10945,No full category mapping supplied; preserve as nominal
+ethnic,G,5914,0.05914,No full category mapping supplied; preserve as nominal
+ethnic,Z,4425,0.04425,No full category mapping supplied; preserve as nominal
+ethnic,O,4198,0.04198,No full category mapping supplied; preserve as nominal
+ethnic,I,3811,0.03811,No full category mapping supplied; preserve as nominal
+ethnic,J,2838,0.02838,No full category mapping supplied; preserve as nominal
+ethnic,F,2127,0.02127,No full category mapping supplied; preserve as nominal
+ethnic,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+ethnic,B,1374,0.01374,No full category mapping supplied; preserve as nominal
+ethnic,R,1046,0.01046,No full category mapping supplied; preserve as nominal
+ethnic,D,866,0.00866,No full category mapping supplied; preserve as nominal
+ethnic,P,486,0.00486,No full category mapping supplied; preserve as nominal
+ethnic,C,244,0.00244,No full category mapping supplied; preserve as nominal
+ethnic,M,149,0.00149,No full category mapping supplied; preserve as nominal
+ethnic,X,86,0.00086,No full category mapping supplied; preserve as nominal
+kid0_2,U,94256,0.94256,No full category mapping supplied; preserve as nominal
+kid0_2,Y,4012,0.04012,No full category mapping supplied; preserve as nominal
+kid0_2,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+kid3_5,U,93572,0.93572,No full category mapping supplied; preserve as nominal
+kid3_5,Y,4696,0.04696,No full category mapping supplied; preserve as nominal
+kid3_5,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+kid6_10,U,90195,0.90195,No full category mapping supplied; preserve as nominal
+kid6_10,Y,8073,0.08073,No full category mapping supplied; preserve as nominal
+kid6_10,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+kid11_15,U,89454,0.89454,No full category mapping supplied; preserve as nominal
+kid11_15,Y,8814,0.08814,No full category mapping supplied; preserve as nominal
+kid11_15,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+kid16_17,U,88304,0.88304,No full category mapping supplied; preserve as nominal
+kid16_17,Y,9964,0.09964,No full category mapping supplied; preserve as nominal
+kid16_17,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal
+creditcd,Y,67234,0.67234,No full category mapping supplied; preserve as nominal
+creditcd,N,31034,0.31034,No full category mapping supplied; preserve as nominal
+creditcd,<MISSING>,1732,0.01732,No full category mapping supplied; preserve as nominal

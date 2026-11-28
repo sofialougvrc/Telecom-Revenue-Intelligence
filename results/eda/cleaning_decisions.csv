@@ -1,0 +1,14 @@
+decision,rule,reason
+Raw files and observations,Read ZIP members into memory; raw dataframe never mutated; verify archive SHA-256 before/after,Preserve provenance
+"Negative age, usage and count",Set impossible negative cells to NaN in prepared view only; add model missingness indicator,Cannot be a valid age or nonnegative measurement; no customer deletion
+Negative billing,Retain signed monetary values; do not log1p signed revenue; use signed log for explanatory regression,Credits/refunds and billing adjustments may be legitimate
+Extreme values,"Keep all rows. Robust summaries, training-quantile bins and exposure sensitivity. Tree model unclipped; linear model train-fitted 0.5/99.5% clipping",A large account can be commercially important; no automatic winsorization of exposure
+Categories,Preserve nominal strings including U/UNKW. Constant missing marker and one-hot encoding; handle unseen categories without refitting,Full code mappings unavailable; label integers would impose artificial order
+Sensitive and proxy variables,"Operational feature allowlist; no ethnicity, children, marital, estimated income, credit flags/codes, home/vehicle ownership or geography in primary targeting",No compelling justification; geography used only for aggregate reliability diagnostics
+Changes,change_mou/change_rev magnitudes excluded from primary predictive model; sign-only diagnostic separately labeled provisional,Percentage definition conflicts with observed ranges
+Recent versus historical averages,Use labeled ratios of overlapping summaries only with positive denominator; do not call them independent periods,Six-month means include recent three months
+Preceding-three-month reconstruction,2*avg6 - avg3 examined only as a conditional arithmetic diagnostic; excluded from primary EDA conclusions/model,"Aligned endpoints, month weighting and rounding are not certified; negative implied values exist"
+Ratio bounds,"Retain raw billing; overage share for positive revenue, nonnegative overage and share<=1; flag excluded cases",Share interpretation fails for negative/zero totals and accounting inconsistencies
+Failure denominator,Separate voice/data failed-call proxies from corresponding attempted calls; minimum-volume sensitivity 10/30/100. Rates>1 masked,Avoid confusing usage volume with reliability; dropped/blocked events may have different scopes
+Learning discipline,"Fixed original 60/20/20 customer split, seed 20261128. Fit imputation, encoders, clipping, scaling and quantile cutoffs on training only","Prevent transformation leakage. Existing holdout is reused, not new independent evidence"
+Missingness,Audit associations for all fields; primary missingness model and flags restricted to operational allowlist,Demographic availability should not become an indirect retention eligibility variable

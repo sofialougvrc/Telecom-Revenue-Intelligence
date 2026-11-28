@@ -1,0 +1,5 @@
+model,cv_mean_roc_auc,calibration,brier,roc_auc,worst_eligible_subgroup_auc,candidate,brier_tie_band,preferred
+Dummy,0.5,raw,0.24998064027777783,0.5,0.5,False,False,False
+Logistic regression,0.6203232491550122,raw,0.23985160300324437,0.6186085450457284,0.546256513555696,False,False,False
+LightGBM,0.6709666880882249,raw,0.22425427780641366,0.6820142551839214,0.6211048133346191,True,True,True
+XGBoost,0.6703989640983257,raw,0.22587358951568604,0.6756763243745596,0.6227887840053145,True,False,False

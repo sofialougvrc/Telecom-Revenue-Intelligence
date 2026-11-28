@@ -1,0 +1,4 @@
+scenario,eligible_n,positive_customer_EV_n,nonnegative_Dmax_n,median_Dmax,fraction_required_s_above_1
+Conservative,11389,0,0,-6.022212284465741,1.0
+Base,11389,0,22,-1.5355780126327838,0.9962244270787602
+Optimistic,11389,1940,9077,0.4177499640306086,0.4312933532355782

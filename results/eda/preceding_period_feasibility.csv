@@ -1,0 +1,4 @@
+recent,six_month,paired_n,paired_tenure_ge6_n,negative_implied_preceding_n,negative_implied_tenure_ge6_n,median_implied_preceding_if_nonnegative,integer_valued_fraction_recent,integer_valued_fraction_six,status
+avg3mou,avg6mou,97161,97161,64,64,352.0,1.0,1.0,"Conditional algebra only: aligned endpoints, arithmetic month weights and rounding not documented. Not used as primary model feature or confirmed trend."
+avg3qty,avg6qty,97161,97161,61,61,124.0,1.0,1.0,"Conditional algebra only: aligned endpoints, arithmetic month weights and rounding not documented. Not used as primary model feature or confirmed trend."
+avg3rev,avg6rev,97161,97161,15,15,48.0,1.0,1.0,"Conditional algebra only: aligned endpoints, arithmetic month weights and rounding not documented. Not used as primary model feature or confirmed trend."

@@ -1,0 +1,7 @@
+model,scenario,equal_contacts,revenue_policy_assumed_s,overlay_s_required_to_match_revenue_policy,required_relative_response_premium,per_contact_cost_reduction_alternative,scope
+LightGBM,Conservative,1003,0.05,0.06357702956954993,0.2715405913909985,0.0017981057046747258,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."
+LightGBM,Base,1003,0.2,0.25519716252648705,0.27598581263243527,0.287648347640178,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."
+LightGBM,Optimistic,1003,0.4,0.5119787079740746,0.2799467699351865,5.525003688438118,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."
+XGBoost,Conservative,1047,0.05,0.06292923424269387,0.2585846848538773,0.0017042352152556927,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."
+XGBoost,Base,1047,0.2,0.2529941444589135,0.2649707222945674,0.2739325490539071,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."
+XGBoost,Optimistic,1047,0.4,0.5082472797670041,0.2706181994175103,5.284203912563988,"Conditional requirement, not measured uplift. Same fixed expenses and cost protocol; holding rosters fixed."

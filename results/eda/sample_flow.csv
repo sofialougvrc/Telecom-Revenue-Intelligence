@@ -1,0 +1,18 @@
+step,scope,records_before,records_after,records_removed_from_primary,records_allocated_elsewhere,records_outside_analysis_scope,affected_records_or_cells,explanation
+Validate Client identifiers,all customers,100000,100000,0,0,0,0,No missing or duplicated IDs; fail rather than silently deduplicate if changed
+Validate Record identifiers,all customers,100000,100000,0,0,0,0,No missing or duplicated IDs; common summaries across distinct IDs retained
+One-to-one inner join,all customers,100000,100000,0,0,0,0,All source IDs match; no join inflation
+Validate target,all customers,100000,100000,0,0,0,0,"Observed binary 0/1, no target imputation"
+Mask impossible negative measurements,all customers,100000,100000,0,0,0,133,Negative age/usage/count cells become missing in prepared view; customers retained
+Preserve signed billing adjustments,all customers,100000,100000,0,0,0,28,Negative revenue/charges may be credits; retained for signed net ledger and model. Positive-domain ratios have separate eligibility.
+Retain extreme but possible observations,all customers,100000,100000,0,0,0,0,No row removed for outliers. Primary tree pipeline does not clip; logistic model-only clipping fitted on training rows.
+Retain missing and undocumented categories,all customers,100000,100000,0,0,0,73315,No blanket complete-case deletion; no global assumption that U means unknown
+Partition,training,100000,60000,0,40000,0,0,"Partition, not a deletion; three partitions sum to full sample"
+Partition,validation,100000,20000,0,80000,0,0,"Partition, not a deletion; three partitions sum to full sample"
+Partition,previously inspected test,100000,20000,0,80000,0,0,"Partition, not a deletion; three partitions sum to full sample"
+Analysis-specific eligibility,observed signed monthly revenue,100000,99643,0,0,357,0,Rows outside scope remain in the full portfolio and model sample
+Analysis-specific eligibility,interpretable overage share,100000,99550,0,0,450,0,Rows outside scope remain in the full portfolio and model sample
+Analysis-specific eligibility,voice failure proxy with >=30 attempts,100000,78703,0,0,21297,0,Rows outside scope remain in the full portfolio and model sample
+Primary imputation and nominal encoding,training,60000,60000,0,0,0,0,Fit on training only; transform without filtering rows. Primary tree inputs are not clipped or scaled.
+Primary imputation and nominal encoding,validation,20000,20000,0,0,0,0,Fit on training only; transform without filtering rows. Primary tree inputs are not clipped or scaled.
+Primary imputation and nominal encoding,test_reused,20000,20000,0,0,0,0,Fit on training only; transform without filtering rows. Primary tree inputs are not clipped or scaled.

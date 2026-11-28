@@ -1,0 +1,4 @@
+model_a,model_b,validation_auc_difference,paired_bootstrap_ci_low,paired_bootstrap_ci_high,replicates,note
+Primary operational HGB,Operational HGB without numeric missing indicators,-0.00013502045598401402,-0.0011173991418137685,0.0010382532715418724,250,"Same validation rows; exploratory fixed ablation, not causal; no tuning on test"
+Primary operational HGB,Operational HGB without equipment,0.016316563554681696,0.012761166912186072,0.01949438266901942,250,"Same validation rows; exploratory fixed ablation, not causal; no tuning on test"
+Tenure plus equipment HGB,Tenure only HGB,0.03701465141460558,0.03050657534163597,0.043317866376280115,250,"Same validation rows; exploratory fixed ablation, not causal; no tuning on test"

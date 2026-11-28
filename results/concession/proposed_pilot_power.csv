@@ -1,0 +1,10 @@
+profit_SD_assumed_MU,ITT_profit_effect_assumed_MU,two_sided_alpha_each_contrast,power,n_per_arm_independent,total_three_arm_n,n_per_arm_with_assumed_cluster_DE_1_05_and_5pct_missing,per_contact_effect_at_10pct_capacity,scope
+100.0,1.0,0.025,0.8,190101,570303,210112,10.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+100.0,3.0,0.025,0.8,21123,63369,23347,30.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+100.0,5.0,0.025,0.8,7605,22815,8406,50.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+250.0,1.0,0.025,0.8,1188130,3564390,1313197,10.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+250.0,3.0,0.025,0.8,132015,396045,145912,30.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+250.0,5.0,0.025,0.8,47526,142578,52529,50.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+500.0,1.0,0.025,0.8,4752519,14257557,5252785,10.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+500.0,3.0,0.025,0.8,528058,1584174,583644,30.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"
+500.0,5.0,0.025,0.8,190101,570303,210112,50.0,"Normal approximation, equal arms, two primary contrasts; SD/effect/ICC/cluster size/missingness all hypothetical"

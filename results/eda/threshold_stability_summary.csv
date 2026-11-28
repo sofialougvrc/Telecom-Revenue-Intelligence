@@ -1,0 +1,7 @@
+family,cutoffs_evaluated,min_segment_n,max_segment_n,min_churn_difference_pp,max_churn_difference_pp,direction
+equipment_and_usage,12,429,3256,7.605759665170547,14.556430078153065,all positive
+frequent_care,3,834,4567,-5.863399219701471,-4.300693849595266,all negative
+high_overage,3,2022,5922,2.177059485500937,4.354171956243025,all positive
+high_overage_share,3,1713,3946,4.398070586355707,6.083496483632706,all positive
+household_gap,3,167,2707,6.206741066010835,17.648230992258405,all positive
+severe_usage_contraction,4,695,2218,10.64740826454535,21.09434799789965,all positive

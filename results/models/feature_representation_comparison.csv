@@ -1,0 +1,4 @@
+model,representation,configuration,parameters,cv_mean_roc_auc,cv_sd_roc_auc,oof_roc_auc,oof_average_precision,oof_brier,n,selected_representation
+LightGBM,core,core_3,"{""min_child_samples"": 100, ""n_estimators"": 250, ""num_leaves"": 31, ""reg_lambda"": 20}",0.6709666880882249,0.001682256022415061,0.6709252369196804,0.651984830105336,0.22721989674648174,60000,True
+LightGBM,raw,representation_check,"{""min_child_samples"": 100, ""n_estimators"": 250, ""num_leaves"": 31, ""reg_lambda"": 20}",0.6718194983805844,0.0014896025271207687,0.671813881327064,0.6525225731862117,0.22704281178593108,60000,False
+LightGBM,extended,representation_check,"{""min_child_samples"": 100, ""n_estimators"": 250, ""num_leaves"": 31, ""reg_lambda"": 20}",0.669485690914252,0.0029798271904241183,0.6694140974485627,0.6500555896336622,0.22751799474934783,60000,False

@@ -1,0 +1,10 @@
+scenario,policy,selected_n,portfolio_break_even_s_including_fixed,feasible_s_le_1,portfolio_fixed_rank_delta_at_s0,portfolio_fixed_rank_slope,scope
+Conservative,A Risk,1138,87.67793254754287,False,-8946.139170418752,159.06099477033786,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Conservative,B Revenue,1138,104.11444069316323,False,-18675.625400620323,227.40001524279432,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Conservative,C RELAY,1138,162.3013056285232,False,-4144.394115917461,56.34208597709767,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Base,A Risk,1138,5.997650872397629,False,-23134.75885885268,4690.9630882875135,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Base,B Revenue,1138,9.39667426976101,False,-61588.4011295705,7086.379629424366,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Base,C RELAY,1138,5.283587166739491,False,-4784.285184070617,1851.8262073281007,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Optimistic,A Risk,1138,0.7669289795382499,True,-24359.79549857189,38282.287254614814,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Optimistic,B Revenue,1138,1.2265158798551556,False,-69965.20158163254,61120.44924398818,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"
+Optimistic,C RELAY,1138,0.4057065276205237,True,-5722.3637287965885,26428.866677801438,"Ranking frozen at scenario assumptions; response constant across customers; s may exceed 1, meaning no feasible rescue rate"

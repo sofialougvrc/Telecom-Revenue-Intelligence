@@ -1,0 +1,9 @@
+column,split,unseen_nonmissing_n,rule
+new_cell,validation,0,one-hot ignore unseen; no encoder refit
+new_cell,test_reused,0,one-hot ignore unseen; no encoder refit
+dualband,validation,0,one-hot ignore unseen; no encoder refit
+dualband,test_reused,0,one-hot ignore unseen; no encoder refit
+refurb_new,validation,0,one-hot ignore unseen; no encoder refit
+refurb_new,test_reused,0,one-hot ignore unseen; no encoder refit
+hnd_webcap,validation,0,one-hot ignore unseen; no encoder refit
+hnd_webcap,test_reused,0,one-hot ignore unseen; no encoder refit

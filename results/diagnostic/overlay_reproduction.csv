@@ -1,0 +1,7 @@
+model,policy,n,observed_sample_churn,mean_monthly_revenue,median_monthly_revenue,historical_churner_monthly_revenue,candidate_cap,unused_contact_capacity,scope
+LightGBM,Risk,1989,0.7375565610859729,49.94588067704374,40.825,71556.31166667001,1989,0,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data
+LightGBM,Revenue,1989,0.6581196581196581,131.64997779453495,109.7425,162916.99499996,1989,0,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data
+LightGBM,RELAY,1003,0.6859421734795613,116.77649634430708,99.165,75192.39916666999,1989,986,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data
+XGBoost,Risk,1989,0.746606334841629,51.854538293936656,42.5725,75065.25,1989,0,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data
+XGBoost,Revenue,1989,0.6586224233283057,130.39582118317244,110.0025,161331.31499996,1989,0,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data
+XGBoost,RELAY,1047,0.6886341929321872,114.43408150271252,97.395,76759.35666667,1989,942,Fixed ranking at hypothetical 3% prior; exploratory reused evaluation data

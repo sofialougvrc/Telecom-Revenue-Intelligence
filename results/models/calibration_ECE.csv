@@ -1,0 +1,5 @@
+model,calibration,ten_bin_ECE,note
+Dummy,raw,3.333333333327415e-05,Descriptive fixed-bin ECE; not a proper scoring rule
+LightGBM,raw,0.0071366119043212535,Descriptive fixed-bin ECE; not a proper scoring rule
+Logistic regression,raw,0.003493942202482396,Descriptive fixed-bin ECE; not a proper scoring rule
+XGBoost,raw,0.008107554674893623,Descriptive fixed-bin ECE; not a proper scoring rule

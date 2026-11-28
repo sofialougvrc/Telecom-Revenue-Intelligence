@@ -1,0 +1,10 @@
+n_per_arm,assumed_SD,MDE_80pct_power_per_eligible,RELAY_contact_fraction_illustrative,note
+1000,100.0,14.470047717463586,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+1000,250.0,36.175119293658966,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+1000,500.0,72.35023858731793,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+5000,100.0,6.471202066782849,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+5000,250.0,16.178005166957124,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+5000,500.0,32.35601033391425,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+10000,100.0,4.5758308638505545,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+10000,250.0,11.439577159626387,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown
+10000,500.0,22.879154319252773,0.05041721121946315,Policy effect diluted by contact fraction; outcome/household variance unknown

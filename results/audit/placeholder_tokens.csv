@@ -1,0 +1,57 @@
+table,column,token,count,interpretation
+Client,new_cell,U,66914,candidate placeholder; meaning not assumed
+Client,crclscod,U,480,candidate placeholder; meaning not assumed
+Client,avg6mou,,2839,blank parsed as missing
+Client,avg6qty,,2839,blank parsed as missing
+Client,avg6rev,,2839,blank parsed as missing
+Client,prizm_social_one,U,23613,candidate placeholder; meaning not assumed
+Client,prizm_social_one,,7388,blank parsed as missing
+Client,area,,40,blank parsed as missing
+Client,dualband,U,222,candidate placeholder; meaning not assumed
+Client,dualband,,1,blank parsed as missing
+Client,refurb_new,,1,blank parsed as missing
+Client,hnd_price,,847,blank parsed as missing
+Client,phones,,1,blank parsed as missing
+Client,models,,1,blank parsed as missing
+Client,hnd_webcap,,10188,candidate placeholder; meaning not assumed
+Client,hnd_webcap,UNKW,235,candidate placeholder; meaning not assumed
+Client,hnd_webcap,,1,blank parsed as missing
+Client,truck,,1732,blank parsed as missing
+Client,rv,,1732,blank parsed as missing
+Client,ownrent,,33706,blank parsed as missing
+Client,lor,,30190,blank parsed as missing
+Client,dwlltype,,31909,blank parsed as missing
+Client,marital,U,37333,candidate placeholder; meaning not assumed
+Client,marital,,1732,blank parsed as missing
+Client,adults,,23019,blank parsed as missing
+Client,infobase,,22079,blank parsed as missing
+Client,income,,25436,blank parsed as missing
+Client,numbcars,,49366,blank parsed as missing
+Client,HHstatin,,37923,blank parsed as missing
+Client,dwllsize,,38308,blank parsed as missing
+Client,forgntvl,,1732,blank parsed as missing
+Client,ethnic,U,10945,candidate placeholder; meaning not assumed
+Client,ethnic,,1732,blank parsed as missing
+Client,kid0_2,U,94256,candidate placeholder; meaning not assumed
+Client,kid0_2,,1732,blank parsed as missing
+Client,kid3_5,U,93572,candidate placeholder; meaning not assumed
+Client,kid3_5,,1732,blank parsed as missing
+Client,kid6_10,U,90195,candidate placeholder; meaning not assumed
+Client,kid6_10,,1732,blank parsed as missing
+Client,kid11_15,U,89454,candidate placeholder; meaning not assumed
+Client,kid11_15,,1732,blank parsed as missing
+Client,kid16_17,U,88304,candidate placeholder; meaning not assumed
+Client,kid16_17,,1732,blank parsed as missing
+Client,creditcd,,1732,blank parsed as missing
+Client,eqpdays,,1,blank parsed as missing
+Record,rev_Mean,,357,blank parsed as missing
+Record,mou_Mean,,357,blank parsed as missing
+Record,totmrc_Mean,,357,blank parsed as missing
+Record,da_Mean,,357,blank parsed as missing
+Record,ovrmou_Mean,,357,blank parsed as missing
+Record,ovrrev_Mean,,357,blank parsed as missing
+Record,vceovr_Mean,,357,blank parsed as missing
+Record,datovr_Mean,,357,blank parsed as missing
+Record,roam_Mean,,357,blank parsed as missing
+Record,change_mou,,891,blank parsed as missing
+Record,change_rev,,891,blank parsed as missing

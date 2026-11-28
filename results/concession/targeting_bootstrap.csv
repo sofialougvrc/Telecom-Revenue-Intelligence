@@ -1,0 +1,2 @@
+comparison,bootstrap_n,CI_low,CI_high,scope
+"B minus A historical churner monthly revenue share, positive-overage cohort, top10%, prior3%",300,0.1311246675966506,0.17711345406840173,Paired customer bootstrap conditional on frozen reused-holdout model and eligibility; not treatment profit or external validation

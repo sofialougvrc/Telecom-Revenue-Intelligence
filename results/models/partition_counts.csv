@@ -1,0 +1,5 @@
+partition,n,stayed,churned,churn_fraction
+development_CV,60000,30263,29737,0.49561666666666665
+calibration_fit,10000,5044,4956,0.4956
+calibration_check,10000,5044,4956,0.4956
+reused_holdout,20000,10087,9913,0.49565

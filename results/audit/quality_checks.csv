@@ -1,0 +1,85 @@
+check,count,fraction,severity,interpretation
+negative_rev_Mean,5,5e-05,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_totmrc_Mean,23,0.00023,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_da_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_ovrmou_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_ovrrev_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_vceovr_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_datovr_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_roam_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_change_mou,53651,0.53651,valid_signed_change,Signed change may be negative
+negative_change_rev,56150,0.5615,valid_signed_change,Signed change may be negative
+negative_drop_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_drop_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_blck_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_blck_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_unan_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_unan_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_plcd_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_plcd_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_recv_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_recv_sms_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_comp_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_comp_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_custcare_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_ccrndmou_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_cc_mou_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_inonemin_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_threeway_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_cvce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_cdat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_rvce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_owylis_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mouowylisv_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_iwylis_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mouiwylisv_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_peak_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_peak_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_peav_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_pead_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_opk_vce_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_opk_dat_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_opkv_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_mou_opkd_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_drop_blk_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_attempt_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_complete_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_callfwdv_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_callwait_Mean,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_months,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_uniqsubs,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_actvsubs,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_totcalls,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_totmou,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_totrev,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_adjrev,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_adjmou,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_adjqty,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avgrev,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avgmou,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avgqty,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg3mou,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg3qty,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg3rev,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg6mou,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg6qty,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_avg6rev,3,3e-05,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_hnd_price,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_phones,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_models,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_truck,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_rv,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_lor,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_adults,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_income,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_numbcars,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_forgntvl,0,0.0,review,Could be invalid or legitimate billing adjustment; do not erase raw value
+negative_eqpdays,133,0.00133,review,Negative equipment age is implausible; preserve raw and treat as missing in model view
+active_above_unique,0,0.0,review,Counts disagree if unique includes all household subscribers; definitions do not fully specify scope
+zero_active_subscribers,81,0.00081,review,"May describe inactive household relationship, not automatically an invalid target"
+overage_above_revenue,81,0.00081,review,Components may have different accounting bases; no exact revenue identity assumed
+equipment_older_than_tenure,5145,0.05145,review,31-day month is only a plausibility bound; device may predate service
+failure_ratio_above_one,4,4e-05,review,Dropped/blocked and attempted calls may have different scope
+completed_above_attempted,0,0.0,review,Check rounding or definitions
+large_household_counts,1,1e-05,review,Review threshold only; no automatic deletion

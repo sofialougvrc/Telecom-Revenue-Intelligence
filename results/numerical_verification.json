@@ -1,0 +1,12 @@
+{
+  "aggregate_tables_numeric_verified": 162,
+  "numeric_tolerance": 1e-10,
+  "original_submitted_notebook_sha256": "06c4657f387f5be88eaf2aa98e850ab646c78feaeb1c77fe499a913dc4d67c86",
+  "original_unchanged": true,
+  "notebooks_structurally_validated": 7,
+  "software_tests_passed": 12,
+  "models_retrained_for_publication": false,
+  "fresh_full_empirical_rerun_for_publication": false,
+  "presentation_pages": 15,
+  "pdf_hidden_resources_removed": true
+}

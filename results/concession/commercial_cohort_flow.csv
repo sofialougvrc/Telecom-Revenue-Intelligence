@@ -1,0 +1,4 @@
+step,n,excluded_since_previous
+Frozen reused holdout,20000,0
+"Financial billing eligibility: R>0, MRC>=0, 0<=overage<=R, all observed",19894,106
+Switch simulation: positive observed overage,11389,8505

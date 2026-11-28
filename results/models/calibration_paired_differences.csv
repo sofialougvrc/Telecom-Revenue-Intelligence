@@ -1,0 +1,7 @@
+model,calibration,brier_difference_vs_raw,paired_bootstrap_ci_low,paired_bootstrap_ci_high,scope
+Logistic regression,sigmoid,4.325184153707199e-05,-3.589536919779041e-05,0.00012274340247849715,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"
+Logistic regression,isotonic,0.00010073545332252092,-0.00041902573561307643,0.0004982420464719766,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"
+LightGBM,sigmoid,-0.00011145480529563765,-0.00029224680255467557,9.84903795624973e-05,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"
+LightGBM,isotonic,0.00010877238579846417,-0.0002821671066621919,0.000500479775459725,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"
+XGBoost,sigmoid,-0.00012229143779914943,-0.0003852860186328137,0.00014947973981245386,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"
+XGBoost,isotonic,0.00016003264431077227,-0.0002799186804764344,0.0006691447976359254,"Calibration-check only; negative favors calibration; sampling uncertainty, not production transport"

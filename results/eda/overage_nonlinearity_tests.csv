@@ -1,0 +1,7 @@
+split,test,likelihood_ratio,df,p_value,n,note,BH_q_within_split
+train,Nonlinear vs linear overage,4.751566654347698,2,0.09294165696316654,60000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,0.09294165696316654
+train,Any overage terms vs controls,132.07639208745968,3,1.9301016214737446e-28,60000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,5.790304864421234e-28
+train,Overage share vs controls,77.39121925229847,2,1.5657061789129058e-17,60000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,2.348559268369359e-17
+test_reused,Nonlinear vs linear overage,2.688693872318254,2,0.26070991249348724,20000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,0.26070991249348724
+test_reused,Any overage terms vs controls,19.091885042256763,3,0.0002616953721667145,20000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,0.0007850861165001435
+test_reused,Overage share vs controls,4.789387158591126,2,0.09120062039980367,20000,Nested likelihood-ratio comparison; assumes independent customers and chosen functional form; exploratory reuse of holdout,0.1368009305997055

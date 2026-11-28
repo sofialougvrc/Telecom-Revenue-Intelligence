@@ -1,0 +1,63 @@
+feature,mean_absolute_SHAP_log_odds,mean_signed_SHAP,commercial_interpretation
+eqpdays,0.27243374024552425,-0.03536543648863576,Potential device diagnostic indicator; replacement effect unknown
+months,0.1812572356998623,0.028834716832006932,Non-actionable relationship history; stratification only
+mou_Mean,0.17065140622138295,-0.004171010113861447,Engagement/usage indicator; verify customer need before intervention
+avgqty,0.08666036435719862,-0.005105060612090697,Engagement/usage indicator; verify customer need before intervention
+totmrc_Mean,0.08640241529954691,-0.013910738705455736,Billing/plan diagnostic; prices and concessions not causal treatments
+avgmou,0.08044344119668395,-0.007828295601481846,Engagement/usage indicator; verify customer need before intervention
+hnd_price,0.0739031372061921,0.013562715234163697,Device/service proxy; not proof of replacement benefit
+household_gap,0.06287060146989325,0.0010839762503228876,Subscription reconciliation indicator; no household key or contagion evidence
+avgrev,0.05018360141133049,-0.004679314559450708,Billing/plan diagnostic; prices and concessions not causal treatments
+calls_3_to_6,0.048944519536255914,0.0011587358353790252,Engagement/usage indicator; verify customer need before intervention
+drop_vce_Mean,0.04642738899592793,-0.001798825751109331,"Potential reliability diagnostic; adjust for usage, verify fault"
+overage_share,0.0443639032558826,-0.004442832331297689,Billing/plan diagnostic; prices and concessions not causal treatments
+rev_Mean,0.04239424103283181,0.014380147656349521,Billing/plan diagnostic; prices and concessions not causal treatments
+voice_failure_rate,0.0390800252436151,0.003030347620868641,"Potential reliability diagnostic; adjust for usage, verify fault"
+vceovr_Mean,0.03679434173912837,-0.001534929206192143,Billing/plan diagnostic; prices and concessions not causal treatments
+uniqsubs,0.03495189694598187,0.0002885971297124189,Subscription reconciliation indicator; no household key or contagion evidence
+comp_vce_Mean,0.03270542742086199,0.0005542961760618274,"Potential reliability diagnostic; adjust for usage, verify fault"
+usage_3_to_6,0.03264611729420952,-0.00017639079508234402,Engagement/usage indicator; verify customer need before intervention
+custcare_Mean,0.031416029819308626,-0.0030614389398782283,Service-use association; frequent contact is not necessarily dissatisfaction
+ovrrev_Mean,0.028609748354956492,-0.004030702646929096,Billing/plan diagnostic; prices and concessions not causal treatments
+revenue_3_to_6,0.027467401469843725,0.0013358411533871944,Billing/plan diagnostic; prices and concessions not causal treatments
+avg3mou,0.027252789489230943,0.013969272984420064,Engagement/usage indicator; verify customer need before intervention
+refurb_new,0.02334199676422268,-0.0017152353455400467,Device/service proxy; not proof of replacement benefit
+hnd_webcap,0.02278933104288195,-0.0014582623597374038,Device/service proxy; not proof of replacement benefit
+ovrmou_Mean,0.021454356422466656,-0.001250902887996847,Billing/plan diagnostic; prices and concessions not causal treatments
+avg6rev,0.019648355956648836,0.006503711987899175,Billing/plan diagnostic; prices and concessions not causal treatments
+phones,0.01913726751430393,-0.0005163415840817859,Device/service proxy; not proof of replacement benefit
+avg6mou,0.01879900465685121,-0.001234378024037576,Engagement/usage indicator; verify customer need before intervention
+cc_mou_Mean,0.01640163520750398,0.0017137053590234653,Service-use association; frequent contact is not necessarily dissatisfaction
+avg6qty,0.011177924587922234,0.005592798499209494,Engagement/usage indicator; verify customer need before intervention
+avg3qty,0.01035634334033045,0.004425351194418992,Engagement/usage indicator; verify customer need before intervention
+plcd_vce_Mean,0.009652055062093113,-0.0028830147588133404,Engagement/usage indicator; verify customer need before intervention
+ccrndmou_Mean,0.008950851837745544,0.0021859522384737344,Service-use association; frequent contact is not necessarily dissatisfaction
+avg3rev,0.008907156740186177,-0.0011119462464905772,Billing/plan diagnostic; prices and concessions not causal treatments
+blck_vce_Mean,0.008695376711353703,-0.002045122596270398,"Potential reliability diagnostic; adjust for usage, verify fault"
+actvsubs,0.0085682464952706,0.001252641863783118,Subscription reconciliation indicator; no household key or contagion evidence
+dualband,0.008393439499189704,-0.000627186769343285,Device/service proxy; not proof of replacement benefit
+plcd_dat_Mean,0.004551056531930465,-0.0003369939997292603,Engagement/usage indicator; verify customer need before intervention
+models,0.0042411767389988414,0.0007279950481224817,Device/service proxy; not proof of replacement benefit
+new_cell,0.0038662870260828563,-0.0006839269694895883,Non-actionable relationship history; stratification only
+rev_Mean [missing],0.0035901204731867537,8.195422530223517e-05,Data availability proxy; investigate collection process
+calls_3_to_6 [missing],0.002660257862904431,-0.00023475384167011452,Data availability proxy; investigate collection process
+hnd_price [missing],0.0021188009628441587,0.0003418561480037621,Data availability proxy; investigate collection process
+datovr_Mean,0.0019210641958882534,-4.623020936368965e-05,Billing/plan diagnostic; prices and concessions not causal treatments
+overage_share [missing],0.0014190955548682924,0.00011620585956162675,Data availability proxy; investigate collection process
+blck_dat_Mean,0.0012737345432924166,-6.066219405317513e-07,"Potential reliability diagnostic; adjust for usage, verify fault"
+usage_3_to_6 [missing],0.0010052954922008248,-0.00011192263192937187,Data availability proxy; investigate collection process
+drop_dat_Mean,0.0009141418593521708,-2.1396224168454215e-05,"Potential reliability diagnostic; adjust for usage, verify fault"
+avg6mou [missing],0.0002195349920792173,-5.80127649045753e-05,Data availability proxy; investigate collection process
+mou_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+totmrc_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+avg6qty [missing],0.0,0.0,Data availability proxy; investigate collection process
+vceovr_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+avg6rev [missing],0.0,0.0,Data availability proxy; investigate collection process
+datovr_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+revenue_3_to_6 [missing],0.0,0.0,Data availability proxy; investigate collection process
+phones [missing],0.0,0.0,Data availability proxy; investigate collection process
+eqpdays [missing],0.0,0.0,Data availability proxy; investigate collection process
+ovrrev_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+ovrmou_Mean [missing],0.0,0.0,Data availability proxy; investigate collection process
+models [missing],0.0,0.0,Data availability proxy; investigate collection process
+voice_failure_rate [missing],0.0,0.0,Data availability proxy; investigate collection process

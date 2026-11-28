@@ -1,0 +1,11 @@
+feature,eligible_n,excluded_n,denominator_rule,upper_bound
+overage_share,99550,450,denominator > 0,1.0
+usage_3_to_6,96443,3557,denominator > 0,
+calls_3_to_6,96380,3620,denominator > 0,
+revenue_3_to_6,97158,2842,denominator > 0,
+usage_3_to_lifetime,99964,36,denominator > 0,
+revenue_3_to_lifetime,100000,0,denominator > 0,
+voice_failure_rate,78703,21297,denominator > 29.999999,1.0
+data_failure_rate,1573,98427,denominator > 9.999999,1.0
+voice_completion_rate,78703,21297,denominator > 29.999999,1.0
+care_minutes_per_call,44308,55692,denominator > 0,

@@ -1,0 +1,25 @@
+model,split,n,design_columns_before_rank_check,full_rank_columns_fitted,dropped_rank_deficient_terms,max_abs_gradient_scaled,log_likelihood,convergence_note
+Adjusted linear overage,train,60000,18,15,log_usage_missing|signed_log_recurring_missing|log_overage_missing,7.049092829447545e-07,-40562.28821067033,Optimization terminated successfully.
+Adjusted nonlinear overage,train,60000,20,17,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,1.7063680388673674e-06,-40559.91242734316,Optimization terminated successfully.
+Controls without overage,train,60000,16,14,log_usage_missing|signed_log_recurring_missing,1.9291184116809745e-06,-40625.95062338689,Optimization terminated successfully.
+Adjusted overage share,train,60000,18,16,log_usage_missing|signed_log_recurring_missing,5.6592365496044295e-06,-40587.25501376074,Optimization terminated successfully.
+Adjusted linear overage,test_reused,20000,18,15,log_usage_missing|signed_log_recurring_missing|log_overage_missing,6.708499654450861e-06,-13566.657904877373,Optimization terminated successfully.
+Adjusted nonlinear overage,test_reused,20000,20,17,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,3.395631935632082e-07,-13565.313557941214,Optimization terminated successfully.
+Controls without overage,test_reused,20000,16,14,log_usage_missing|signed_log_recurring_missing,4.435296759197627e-06,-13574.859500462342,Optimization terminated successfully.
+Adjusted overage share,test_reused,20000,18,16,log_usage_missing|signed_log_recurring_missing,3.512397483973473e-07,-13572.464806883047,Optimization terminated successfully.
+age_x_decline,train,60000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,5.022177049340826e-06,-40552.299961380355,Optimization terminated successfully.
+tenure_x_decline,train,60000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,1.680588502495084e-05,-40558.929415301085,Desired error not necessarily achieved due to precision loss.
+failure_x_decline,train,60000,21,18,log_usage_missing|signed_log_recurring_missing|log_overage_missing,8.876124013568187e-07,-40559.910223254024,Optimization terminated successfully.
+overage_x_decline,train,60000,21,18,log_usage_missing|signed_log_recurring_missing|log_overage_missing,1.6109412115383748e-06,-40559.91242624391,Optimization terminated successfully.
+gap_x_decline,train,60000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,8.026069025390825e-06,-40559.89726550003,Optimization terminated successfully.
+gap_x_overage,train,60000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,2.49121911082284e-05,-40558.36247147814,Desired error not necessarily achieved due to precision loss.
+failure_x_care,train,60000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,1.821418464942326e-07,-40559.76666280397,Optimization terminated successfully.
+age_x_decline,test_reused,20000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,5.713240705418343e-06,-13564.278517186867,Optimization terminated successfully.
+tenure_x_decline,test_reused,20000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,1.2691249651197722e-06,-13564.89686197145,Optimization terminated successfully.
+failure_x_decline,test_reused,20000,21,18,log_usage_missing|signed_log_recurring_missing|log_overage_missing,5.569911152747409e-06,-13564.928074864052,Optimization terminated successfully.
+overage_x_decline,test_reused,20000,21,18,log_usage_missing|signed_log_revenue_missing|signed_log_recurring_missing,3.4974382856489683e-07,-13561.58456653883,Optimization terminated successfully.
+gap_x_decline,test_reused,20000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,2.004205129502168e-05,-13564.477562468348,Desired error not necessarily achieved due to precision loss.
+gap_x_overage,test_reused,20000,21,18,log_usage_missing|signed_log_recurring_missing|log_overage_missing,6.520570110524204e-07,-13565.26071643109,Optimization terminated successfully.
+failure_x_care,test_reused,20000,21,18,signed_log_revenue_missing|signed_log_recurring_missing|log_overage_missing,3.5874313510930733e-06,-13565.187393398559,Optimization terminated successfully.
+Complete-case nonlinear sensitivity,train,45595,13,13,,1.6838855856349255e-06,-30879.03309792556,Optimization terminated successfully.
+Complete-case nonlinear sensitivity,test_reused,15170,13,13,,1.130647359559589e-05,-10289.383662690108,Desired error not necessarily achieved due to precision loss.

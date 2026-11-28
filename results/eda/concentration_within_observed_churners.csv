@@ -1,0 +1,7 @@
+rank_by,top_fraction_among_observed_churners,n,eligible_churners,measure_sum,share_of_churner_measure,note
+rev_Mean,0.1,4932,49317,783529.1625002,0.27293102326602176,"Outcome-conditioned historical concentration, not a prospective targeting rule"
+rev_Mean,0.2,9864,49317,1222608.9950001598,0.42587811664195835,"Outcome-conditioned historical concentration, not a prospective targeting rule"
+totrev,0.1,4957,49562,13900774.67,0.2724808303487376,"Outcome-conditioned historical concentration, not a prospective targeting rule"
+totrev,0.2,9913,49562,21874659.48,0.42878368437766246,"Outcome-conditioned historical concentration, not a prospective targeting rule"
+adjrev,0.1,4957,49562,13403196.91,0.2823911727266671,"Outcome-conditioned historical concentration, not a prospective targeting rule"
+adjrev,0.2,9913,49562,20986910.37,0.44217198860012497,"Outcome-conditioned historical concentration, not a prospective targeting rule"

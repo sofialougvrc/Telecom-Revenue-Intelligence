@@ -1,0 +1,17 @@
+feature,nonmissing_n,missing_or_ineligible_n,min,median,p99,max,handling
+household_gap,100000,0,0.0,0.0,2.0,143.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+overage_share,99550,450,0.0,0.025367169959008794,0.7877419513856844,1.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+voice_failure_rate,78703,21297,0.0,0.0550621669578208,0.2803662948010387,0.9308176100943396,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+usage_3_to_6,96443,3557,0.0,1.0122249388753055,1.75,3.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+calls_3_to_6,96380,3620,0.0,1.0058997563522452,1.6818181818181819,3.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+revenue_3_to_6,97158,2842,0.03571428571428571,1.0,1.5625,12.5,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+recurring_share,67246,32754,0.0,0.8196318757824307,1.0,1.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+usage_3_to_lifetime,99964,36,0.0,1.0370217968695263,2.6684426164475497,11.106693174287606,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+revenue_3_to_lifetime,100000,0,0.023518344308560677,0.9879654597015217,2.1964612568639414,7.457983193277311,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+voice_completion_rate,78703,21297,0.0,0.7668269226522051,0.9503811380392029,1.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+care_calls_per_100_attempts,78703,21297,0.0,0.19801980182139006,10.410071179907764,121.33333333333334,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+care_minutes_per_contact,44308,55692,0.01999999949,1.5151923079784284,20.32464999190128,693.72000069372,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+revenue_summary_deviation,97161,2839,0.0,0.07272727272727272,0.8108108108108109,2.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+usage_contraction,96443,3557,0.0,0.0,1.0,1.0,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+equipment_age_x_contraction,96313,3687,0.0,0.0,1.4297173117201813,4.695890410958904,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.
+overage_share_x_contraction,96057,3943,0.0,0.0,0.1336322262904585,0.9593412381331655,No row deletion; invalid domain -> missing; train-fitted median and indicator. Linear model clips numeric extremes on fold training only.

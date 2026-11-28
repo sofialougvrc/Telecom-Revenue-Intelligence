@@ -1,0 +1,13 @@
+model,variant,threshold,TN,FP,FN,TP,n
+Dummy,raw,0.5,10087,0,9913,0,20000
+Dummy,selected:raw,0.5,10087,0,9913,0,20000
+Dummy,development_F1_threshold,0.49561666666666665,0,10087,0,9913,20000
+Logistic regression,raw,0.5,6171,3916,4410,5503,20000
+Logistic regression,selected:raw,0.5,6171,3916,4410,5503,20000
+Logistic regression,development_F1_threshold,0.3541037807270095,1166,8921,543,9370,20000
+LightGBM,raw,0.5,6148,3939,3610,6303,20000
+LightGBM,selected:raw,0.5,6148,3939,3610,6303,20000
+LightGBM,development_F1_threshold,0.33493642387702627,2498,7589,848,9065,20000
+XGBoost,raw,0.5,6087,4000,3577,6336,20000
+XGBoost,selected:raw,0.5,6087,4000,3577,6336,20000
+XGBoost,development_F1_threshold,0.37549614906311035,3094,6993,1200,8713,20000

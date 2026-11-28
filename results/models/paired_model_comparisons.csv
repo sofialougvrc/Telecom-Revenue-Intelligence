@@ -1,0 +1,7 @@
+preferred,comparator,metric,difference,ci_low,ci_high,note
+LightGBM,Dummy,ROC_AUC_difference,0.17273340919174174,0.16394924730959964,0.17997513767414144,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."
+LightGBM,Dummy,Brier_difference,-0.023396036938479775,-0.025124411213170907,-0.021104856403922772,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."
+LightGBM,Logistic regression,ROC_AUC_difference,0.05694835042064328,0.050006965119039695,0.06336052227394497,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."
+LightGBM,Logistic regression,Brier_difference,-0.013285359601861474,-0.01468751251607011,-0.011662696319441095,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."
+LightGBM,XGBoost,ROC_AUC_difference,0.0014150121022660223,-0.0003181600166506759,0.0033301221808898604,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."
+LightGBM,XGBoost,Brier_difference,-0.000437412469939058,-0.000903713830131984,-2.818067375218234e-05,"Paired customer bootstrap, descriptive reused-holdout comparison. Model choice remains frozen."

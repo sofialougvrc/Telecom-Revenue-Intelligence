@@ -1,0 +1,7 @@
+variable,sensitivity,training_p99,n,mean,median,sum_measure,churn_rate,note
+rev_Mean,all_observed,226.98170000000007,99643,58.71998484590209,48.195,5851035.450000222,0.49493692482161317,Sensitivity only; no row excluded from primary portfolio
+rev_Mean,exclude_above_training_p99,226.98170000000007,98637,56.06640365684501,47.7,5530221.857500222,0.4947230755193284,Sensitivity only; no row excluded from primary portfolio
+ovrrev_Mean,all_observed,137.22000000000043,99643,13.559559954035176,1.0,1351115.232499927,0.49493692482161317,Sensitivity only; no row excluded from primary portfolio
+ovrrev_Mean,exclude_above_training_p99,137.22000000000043,98608,11.507716868813148,0.8775,1134752.944999927,0.49447306506571476,Sensitivity only; no row excluded from primary portfolio
+totrev,all_observed,4381.003900000007,100000,1031.9249883,804.53,103192498.83,0.49562,Sensitivity only; no row excluded from primary portfolio
+totrev,exclude_above_training_p99,4381.003900000007,98969,981.2480090735484,798.47,97113134.21000001,0.49652921621922014,Sensitivity only; no row excluded from primary portfolio

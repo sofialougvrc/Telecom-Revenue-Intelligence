@@ -1,0 +1,5 @@
+model,representation,configuration,parameters,cv_mean_roc_auc,cv_sd_roc_auc,oof_roc_auc,oof_average_precision,oof_brier,n
+Dummy,core,core_1,{},0.5,0.0,0.49997777606977,0.4956055559292015,0.24998078708333335,60000
+Logistic regression,core,core_3,"{""C"": 10}",0.6203232491550122,0.0020100371038417352,0.6203236890769442,0.5999520178617723,0.2390827329181881,60000
+LightGBM,core,core_3,"{""min_child_samples"": 100, ""n_estimators"": 250, ""num_leaves"": 31, ""reg_lambda"": 20}",0.6709666880882249,0.001682256022415061,0.6709252369196804,0.651984830105336,0.22721989674648174,60000
+XGBoost,core,core_2,"{""colsample_bytree"": 0.9, ""max_depth"": 4, ""min_child_weight"": 20, ""n_estimators"": 350, ""reg_lambda"": 10, ""subsample"": 0.9}",0.6703989640983257,0.0017275623867062126,0.6703420804348462,0.6511943044248563,0.22739762989979262,60000

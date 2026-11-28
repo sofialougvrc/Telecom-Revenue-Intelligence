@@ -1,0 +1,119 @@
+column,primary_feature,reason,definition
+rev_Mean,True,operational allowlist,Mean monthly revenue (charge amount)
+mou_Mean,True,operational allowlist,Mean number of monthly minutes of use
+totmrc_Mean,True,operational allowlist,Mean total monthly recurring charge
+da_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of directory assisted calls
+ovrmou_Mean,True,operational allowlist,Mean overage minutes of use
+ovrrev_Mean,True,operational allowlist,Mean overage revenue
+vceovr_Mean,True,operational allowlist,Mean revenue of voice overage
+datovr_Mean,True,operational allowlist,Mean revenue of data overage
+roam_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of roaming calls
+change_mou,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Percentage change in monthly minutes of use vs previous three month average
+change_rev,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Percentage change in monthly revenue vs previous three month average
+drop_vce_Mean,True,operational allowlist,Mean number of dropped (failed) voice calls
+drop_dat_Mean,True,operational allowlist,Mean number of dropped (failed) data calls
+blck_vce_Mean,True,operational allowlist,Mean number of blocked (failed) voice calls
+blck_dat_Mean,True,operational allowlist,Mean number of blocked (failed) data calls
+unan_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of unanswered voice calls
+unan_dat_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of unanswered data calls
+plcd_vce_Mean,True,operational allowlist,Mean number of attempted voice calls placed
+plcd_dat_Mean,True,operational allowlist,Mean number of attempted data calls placed
+recv_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of received voice calls
+recv_sms_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",
+comp_vce_Mean,True,operational allowlist,Mean number of completed voice calls
+comp_dat_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of completed data calls
+custcare_Mean,True,operational allowlist,Mean number of customer care calls
+ccrndmou_Mean,True,operational allowlist,Mean rounded minutes of use of customer care calls
+cc_mou_Mean,True,operational allowlist,Mean unrounded minutes of use of customer care (see CUSTCARE_MEAN) calls
+inonemin_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of inbound calls less than one minute
+threeway_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of three way calls
+mou_cvce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of completed voice calls
+mou_cdat_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of completed data calls
+mou_rvce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of received voice calls
+owylis_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of outbound wireless to wireless voice calls
+mouowylisv_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of outbound wireless to wireless voice calls
+iwylis_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",
+mouiwylisv_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of inbound wireless to wireless voice calls
+peak_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of inbound and outbound peak voice calls
+peak_dat_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of peak data calls
+mou_peav_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of peak voice calls
+mou_pead_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of peak data calls
+opk_vce_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of off-peak voice calls
+opk_dat_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of off-peak data calls
+mou_opkv_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of off-peak voice calls
+mou_opkd_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean unrounded minutes of use of off-peak data calls
+drop_blk_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of dropped or blocked calls
+attempt_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of attempted calls
+complete_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of completed calls
+callfwdv_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of call forwarding calls
+callwait_Mean,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Mean number of call waiting calls
+churn,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Instance of churn between 31-60 days after observation date
+months,True,operational allowlist,Total number of months in service
+uniqsubs,True,operational allowlist,Number of unique subscribers in the household
+actvsubs,True,operational allowlist,Number of active subscribers in household
+new_cell,True,operational allowlist,New cell phone user
+crclscod,False,excluded sensitive/proxy field or geography,Credit class code
+asl_flag,False,excluded sensitive/proxy field or geography,Account spending limit
+totcalls,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Total number of calls over the life of the customer
+totmou,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Total minutes of use over the life of the customer
+totrev,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Total revenue
+adjrev,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Billing adjusted total revenue over the life of the customer
+adjmou,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Billing adjusted total minutes of use over the life of the customer
+adjqty,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Billing adjusted total number of calls over the life of the customer
+avgrev,True,operational allowlist,Average monthly revenue over the life of the customer
+avgmou,True,operational allowlist,Average monthly minutes of use over the life of the customer
+avgqty,True,operational allowlist,Average monthly number of calls over the life of the customer
+avg3mou,True,operational allowlist,Average monthly minutes of use over the previous three months
+avg3qty,True,operational allowlist,Average monthly number of calls over the previous three months
+avg3rev,True,operational allowlist,Average monthly revenue over the previous three months
+avg6mou,True,operational allowlist,Average monthly minutes of use over the previous six months
+avg6qty,True,operational allowlist,Average monthly number of calls over the previous six months
+avg6rev,True,operational allowlist,Average monthly revenue over the previous six months
+prizm_social_one,False,excluded sensitive/proxy field or geography,Social group letter only
+area,False,excluded sensitive/proxy field or geography,Geogrpahic area
+dualband,True,operational allowlist,Dualband
+refurb_new,True,operational allowlist,Handset: refurbished or new
+hnd_price,True,operational allowlist,Current handset price
+phones,True,operational allowlist,Number of handsets issued
+models,True,operational allowlist,Number of models issued
+hnd_webcap,True,operational allowlist,Handset web capability
+truck,False,excluded sensitive/proxy field or geography,Truck indicator
+rv,False,excluded sensitive/proxy field or geography,RV indicator
+ownrent,False,excluded sensitive/proxy field or geography,Home owner/renter status
+lor,False,excluded sensitive/proxy field or geography,Length of residence
+dwlltype,False,excluded sensitive/proxy field or geography,Dwelling Unit type
+marital,False,excluded sensitive/proxy field or geography,Marital Status
+adults,False,excluded sensitive/proxy field or geography,Number of adults in household
+infobase,False,excluded sensitive/proxy field or geography,InfoBase match
+income,False,excluded sensitive/proxy field or geography,Estimated income
+numbcars,False,excluded sensitive/proxy field or geography,Known number of vehicles
+HHstatin,False,excluded sensitive/proxy field or geography,Premier household status indicator
+dwllsize,False,excluded sensitive/proxy field or geography,Dwelling size
+forgntvl,False,excluded sensitive/proxy field or geography,Foreign travel dummy variable
+ethnic,False,excluded sensitive/proxy field or geography,Ethnicity roll-up code
+kid0_2,False,excluded sensitive/proxy field or geography,Child 0 - 2 years of age in household
+kid3_5,False,excluded sensitive/proxy field or geography,Child 3 - 5 years of age in household
+kid6_10,False,excluded sensitive/proxy field or geography,Child 6 - 10 years of age in household
+kid11_15,False,excluded sensitive/proxy field or geography,Child 11 - 15 years of age in household
+kid16_17,False,excluded sensitive/proxy field or geography,Child 16 - 17 years of age in household
+creditcd,False,excluded sensitive/proxy field or geography,Credit card indicator
+eqpdays,True,operational allowlist,Number of days (age) of current equipment
+household_gap,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+household_gap_present,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+provisional_mou_decline,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+provisional_rev_decline,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+overage_share,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+usage_3_to_6,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+calls_3_to_6,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+revenue_3_to_6,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+usage_3_to_lifetime,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+revenue_3_to_lifetime,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+voice_failure_rate,True,operational allowlist,Derived; see code and cleaning_decisions.csv
+data_failure_rate,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+voice_completion_rate,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+care_minutes_per_call,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+monthly_revenue_less_recurring,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+unreconciled_billing_residual,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+usage_down_20pct_overlap,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+calls_down_20pct_overlap,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv
+revenue_down_20pct_overlap,False,"target, ID, cumulative measure, redundant or ambiguous diagnostic",Derived; see code and cleaning_decisions.csv

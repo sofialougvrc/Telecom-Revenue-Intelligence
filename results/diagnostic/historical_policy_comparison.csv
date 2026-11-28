@@ -1,0 +1,13 @@
+model,design,policy,eligible_n,contact_cap,selected_n,unused_capacity,observed_precision,historical_churner_monthly_revenue,historical_churner_revenue_capture,scope
+LightGBM,Natural 10% cap,Risk,19894,1989,1989,0,0.7375565610859729,71556.31166667001,0.1235269542976576,"Historical targeting, not recovered revenue or intervention benefit"
+LightGBM,Natural 10% cap,Revenue,19894,1989,1989,0,0.6581196581196581,162916.99499996,0.2812419998590504,"Historical targeting, not recovered revenue or intervention benefit"
+LightGBM,Natural 10% cap,RELAY,19894,1989,1003,986,0.6859421734795613,75192.39916666999,0.12980389624691674,"Historical targeting, not recovered revenue or intervention benefit"
+LightGBM,Equal contact capacity,Risk,19894,1003,1003,0,0.7836490528414756,33390.14416667,0.057641076187408075,"Historical targeting, not recovered revenue or intervention benefit"
+LightGBM,Equal contact capacity,Revenue,19894,1003,1003,0,0.6859421734795613,104105.3541666,0.17971604498263974,"Historical targeting, not recovered revenue or intervention benefit"
+LightGBM,Equal contact capacity,RELAY,19894,1003,1003,0,0.6859421734795613,75192.39916666999,0.12980389624691674,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Natural 10% cap,Risk,19894,1989,1989,0,0.746606334841629,75065.25,0.12958439989593942,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Natural 10% cap,Revenue,19894,1989,1989,0,0.6586224233283057,161331.31499996,0.27850465613173325,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Natural 10% cap,RELAY,19894,1989,1047,942,0.6886341929321872,76759.35666667,0.13250891950734608,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Equal contact capacity,Risk,19894,1047,1047,0,0.7860553963705826,36280.208333329996,0.06263016542240556,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Equal contact capacity,Revenue,19894,1047,1047,0,0.6714422158548233,105736.8125,0.18253241539489934,"Historical targeting, not recovered revenue or intervention benefit"
+XGBoost,Equal contact capacity,RELAY,19894,1047,1047,0,0.6886341929321872,76759.35666667,0.13250891950734608,"Historical targeting, not recovered revenue or intervention benefit"

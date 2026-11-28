@@ -1,0 +1,41 @@
+model,rank_decile,decile_n,decile_churners,precision_in_decile,fraction_of_all_churners_in_decile,cumulative_n,cumulative_precision,cumulative_recall_gains,cumulative_lift,fraction_contacted,ranking
+Dummy,1,2000,1000,0.5,0.10087763542822556,2000,0.5,0.10087763542822556,1.0087763542822556,0.1,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,2,2000,959,0.4795,0.09674165237566831,4000,0.48975,0.19761928780389387,0.9880964390194694,0.2,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,3,2000,962,0.481,0.097044285281953,6000,0.48683333333333334,0.29466357308584684,0.9822119102861563,0.3,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,4,2000,996,0.498,0.10047412488651267,8000,0.489625,0.39513769797235954,0.9878442449308988,0.4,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,5,2000,1026,0.513,0.10350045394935943,10000,0.4943,0.49863815192171895,0.997276303843438,0.5,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,6,2000,994,0.497,0.1002723696156562,12000,0.49475,0.5989105215373751,0.998184202562292,0.6,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,7,2000,984,0.492,0.09926359326137395,14000,0.4943571428571429,0.6981741147987491,0.9973915925696417,0.7,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,8,2000,1016,0.508,0.10249167759507717,16000,0.4960625,0.8006657923938263,1.000832240492283,0.8,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,9,2000,975,0.4875,0.09835569454251993,18000,0.4951111111111111,0.8990214869363462,0.9989127632626069,0.9,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Dummy,10,2000,1001,0.5005,0.10097851306365378,20000,0.49565,1.0,1.0,1.0,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,1,2000,1331,0.6655,0.1342681327549682,2000,0.6655,0.1342681327549682,1.3426813275496823,0.1,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,2,2000,1255,0.6275,0.12660143246242309,4000,0.6465,0.2608695652173913,1.3043478260869565,0.2,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,3,2000,1094,0.547,0.11036013315847877,6000,0.6133333333333333,0.37122969837587005,1.237432327919567,0.3,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,4,2000,1075,0.5375,0.10844345808534248,8000,0.594375,0.47967315646121256,1.1991828911530313,0.4,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,5,2000,1042,0.521,0.10511449611621104,10000,0.5797,0.5847876525774236,1.1695753051548472,0.5,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,6,2000,965,0.4825,0.09734691818823767,12000,0.5635,0.6821345707656613,1.136890951276102,0.6,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,7,2000,898,0.449,0.09058811661454655,14000,0.5471428571428572,0.7727226873802078,1.103889553400297,0.7,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,8,2000,820,0.41,0.08271966105114496,16000,0.53,0.8554423484313528,1.069302935539191,0.8,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,9,2000,790,0.395,0.0796933319882982,18000,0.515,0.935135680419651,1.0390396449107233,0.9,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+Logistic regression,10,2000,643,0.3215,0.06486431958034904,20000,0.49565,1.0,1.0,1.0,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,1,2000,1482,0.741,0.14950065570463028,2000,0.741,0.14950065570463028,1.495006557046303,0.1,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,2,2000,1338,0.669,0.13497427620296581,4000,0.705,0.2844749319075961,1.4223746595379805,0.2,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,3,2000,1170,0.585,0.11802683345102391,6000,0.665,0.40250176535862,1.3416725511954002,0.3,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,4,2000,1112,0.556,0.11217593059618683,8000,0.63775,0.5146776959548068,1.2866942398870171,0.4,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,5,2000,1072,0.536,0.1081408251790578,10000,0.6174,0.6228185211338646,1.2456370422677292,0.5,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,6,2000,980,0.49,0.09886008271966105,12000,0.5961666666666666,0.7216786038535257,1.2027976730892094,0.6,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,7,2000,902,0.451,0.09099162715625946,14000,0.5754285714285714,0.8126702310097851,1.1609574728711216,0.7,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,8,2000,776,0.388,0.07828104509230303,16000,0.552,0.8909512761020881,1.1136890951276104,0.8,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,9,2000,663,0.3315,0.06688187228891355,18000,0.5275,0.9578331483910018,1.0642590537677796,0.9,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+LightGBM,10,2000,418,0.209,0.04216685160899829,20000,0.49565,1.0,1.0,1.0,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,1,2000,1498,0.749,0.15111469787148188,2000,0.749,0.15111469787148188,1.511146978714819,0.1,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,2,2000,1285,0.6425,0.12962776152526984,4000,0.69575,0.28074245939675174,1.4037122969837588,0.2,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,3,2000,1204,0.602,0.12145667305558358,6000,0.6645,0.4021991324523353,1.3406637748411177,0.3,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,4,2000,1139,0.5695,0.11489962675274891,8000,0.64075,0.5170987592050842,1.2927468980127108,0.4,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,5,2000,1054,0.527,0.10632502774134975,10000,0.618,0.623423786946434,1.246847573892868,0.5,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,6,2000,965,0.4825,0.09734691818823767,12000,0.5954166666666667,0.7207707051346717,1.2012845085577861,0.6,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,7,2000,879,0.4395,0.08867144154141027,14000,0.5731428571428572,0.8094421466760819,1.1563459238229743,0.7,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,8,2000,802,0.401,0.0809038636134369,16000,0.551625,0.8903460102895188,1.1129325128618985,0.8,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,9,2000,663,0.3315,0.06688187228891355,18000,0.5271666666666667,0.9572278825784324,1.0635865361982582,0.9,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random
+XGBoost,10,2000,424,0.212,0.04277211742156764,20000,0.49565,1.0,1.0,1.0,Raw model risk; deterministic random tie-break independent of outcome; dummy ties random

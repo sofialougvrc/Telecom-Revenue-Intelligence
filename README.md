@@ -2,8 +2,6 @@
 
 An end-to-end analytical framework integrating predictive machine learning, commercial intelligence, financial modeling, and intervention governance to support customer retention and revenue protection within the telecommunications industry.
 
-## GCI World — Matsuo-Iwasawa Laboratory, The University of Tokyo (UTokyo)
-
 | | |
 |---|---|
 | Program | GCI World 2026 September |
@@ -11,8 +9,6 @@ An end-to-end analytical framework integrating predictive machine learning, comm
 | Institution | Matsuo-Iwasawa Laboratory, The University of Tokyo |
 | Domain | Data Science, Machine Learning & Business Consulting |
 | Completion | November 2026 |
-
-Developed as the final assignment for GCI World 2026 September, RELAY integrates applied data science and machine learning with commercial strategy, addressing a telecommunications business problem through quantitative analysis and evidence-driven decision-making.
 
 ## Project Overview
 
@@ -58,7 +54,7 @@ Experimental Design & Financial Governance
 Business Strategy & Implementation
 ```
 
-## Technical Stack
+## Tech Stack
 
 | Category | Technologies |
 |---|---|

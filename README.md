@@ -2,7 +2,6 @@
 
 An end-to-end analytical framework integrating predictive machine learning, commercial intelligence, financial modeling, and intervention governance to support customer retention and revenue protection within the telecommunications industry.
 
-| | |
 |---|---|
 | Program | GCI World 2026 September |
 | Project | Final Assignment |

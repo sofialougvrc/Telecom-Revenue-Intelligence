@@ -207,18 +207,6 @@ Revenue-weighted customer prioritization provides a commercial benchmark for ret
 
 The proposed strategy emphasizes operational recovery, financial discipline, and prospective experimental validation before commercial deployment.
 
-## Repository Contents
-
-The repository documents the technical and analytical components of RELAY, including Python source code, Jupyter notebooks, analytical methodologies, available research outputs, and supporting documentation.
-
-The analytical notebooks cover the complete workflow from data validation and exploratory analysis through machine learning development, commercial evaluation, financial simulation, and experimental design.
-
-## Reproducibility & Data Availability
-
-The original telecommunications dataset was provided through GCI World.
-
-Source datasets, course materials, and customer-level records are excluded from the repository. Reproduction of the original empirical analysis requires authorized access to the underlying dataset.
-
 ## Methodological Limitations
 
 - The historical dataset may not represent current production customer populations.

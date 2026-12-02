@@ -44,8 +44,7 @@ publication preparation. Reproduction requires authorized original data and the
 recorded environment. Twelve software tests use independent fictional fixtures.
 
 The evidence register is reindexed to the released aggregate tables and includes
-row references and hashes. It does not confer independent validation. See
-presentation_consistency.md for proposal-versus-analysis scope differences.
+row references and hashes. It does not confer independent validation.
 
 The existing remote contains an MIT LICENSE and an initial commit with existing
 author metadata. These are preserved; no history rewrite or visibility change is

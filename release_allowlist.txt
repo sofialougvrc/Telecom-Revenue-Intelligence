@@ -8,7 +8,6 @@ docs/implementation_framework.md
 docs/limitations.md
 docs/methodology.md
 docs/model_selection.md
-docs/presentation_consistency.md
 docs/references.md
 docs/release_scope.md
 docs/reproducibility.md
